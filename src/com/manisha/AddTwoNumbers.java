@@ -6,6 +6,7 @@ public class AddTwoNumbers {
     public static void main(String[] args) {
         // Take input of 2 numbers and print the sum
         Scanner in = new Scanner(System.in);
+//        int num1,num2,sum;
 
 
         System.out.println("Enter number 1 : ");
