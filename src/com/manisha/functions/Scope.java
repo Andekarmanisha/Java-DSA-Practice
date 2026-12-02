@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.functions;
 
 public class Scope {
     public static void main(String[] args) {

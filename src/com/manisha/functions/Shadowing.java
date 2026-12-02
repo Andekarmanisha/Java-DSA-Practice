@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.functions;
 
 public class Shadowing {
     static int x = 20; // this will be shadowed at line 8

@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.functions;
 import java.util.Arrays;
 
 public class VarArgs {

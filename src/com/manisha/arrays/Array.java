@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.arrays;
 
 public class Array {
     public static void main(String[] args) {

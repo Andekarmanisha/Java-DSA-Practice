@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.arrays;
 
 import java.util.Arrays;
 import java.util.Scanner;

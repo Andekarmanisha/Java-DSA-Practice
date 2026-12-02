@@ -1,5 +1,5 @@
-package com.manisha;
-import java.util.Scanner;
+package com.manisha.basics;
+
 public class MaximumNumber {
     public static void main(String[] args) {
 //       Scanner in = new Scanner(System.in);
