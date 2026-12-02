@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.basics;
 
 public class basic {
     public static void main(String[] args) {

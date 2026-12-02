@@ -1,6 +1,5 @@
-package com.manisha;
+package com.manisha.switchstatements;
 
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class SwitchStatement {

@@ -1,6 +1,4 @@
-package com.manisha;
-import java.net.StandardSocketOptions;
-import java.sql.SQLOutput;
+package com.manisha.basics;
 import java.util.Scanner;
 public class Inputs {
     ;

@@ -1,6 +1,4 @@
-package com.manisha;
-
-import java.util.Scanner;
+package com.manisha.basics;
 
 public class loops {
     /*

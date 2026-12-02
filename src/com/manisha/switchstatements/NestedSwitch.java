@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.switchstatements;
 
 import java.util.Scanner;
 

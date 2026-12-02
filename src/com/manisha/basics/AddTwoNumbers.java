@@ -1,4 +1,4 @@
-package com.manisha;
+package com.manisha.basics;
 
 import java.util.Scanner;
 
