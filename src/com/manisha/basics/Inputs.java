@@ -9,7 +9,7 @@ public class Inputs {
 //        int rollno = input.nextInt();
 //        System.out.println("Your roll no is " + rollno);
 //        float marks = input.nextInt();
-//        System.out.println(marks);;
+//        System.out.println(marks);
         int num1 = input.nextInt();
         int num2 = input.nextInt();
 
